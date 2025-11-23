@@ -1,0 +1,8 @@
+{
+  "name": "Van Gogh FX",
+  "description": "Real-time webcam to Van Gogh style particle renderer with audio visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
